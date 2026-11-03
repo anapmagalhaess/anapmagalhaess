@@ -23,66 +23,46 @@
 
 <div align="center">
 
-<!-- DESIGN — #FFB3D1 -->
-<img src="https://api.iconify.design/simple-icons:adobephotoshop.svg?color=%23FFB3D1" width="38" height="38" alt="Photoshop" title="Photoshop" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:figma.svg?color=%23FFB3D1" width="38" height="38" alt="Figma" title="Figma" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:autodeskmaya.svg?color=%23FFB3D1" width="38" height="38" alt="Autodesk Maya" title="Autodesk Maya" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:canva.svg?color=%23FFB3D1" width="38" height="38" alt="Canva" title="Canva"/>
+<!-- DESIGN -->
+<p>
+  <img src="https://img.shields.io/badge/Adobe%20Photoshop-FFB3D1?style=for-the-badge&logo=adobephotoshop&logoColor=black" alt="Photoshop" />
+  <img src="https://img.shields.io/badge/Figma-FFB3D1?style=for-the-badge&logo=figma&logoColor=black" alt="Figma" />
+  <img src="https://img.shields.io/badge/Autodesk%20Maya-FFB3D1?style=for-the-badge&logo=autodeskmaya&logoColor=black" alt="Autodesk Maya" />
+  <img src="https://img.shields.io/badge/Canva-FFB3D1?style=for-the-badge&logo=canva&logoColor=black" alt="Canva" />
+</p>
 
-<br />
+<!-- FRONT-END -->
+<p>
+  <img src="https://img.shields.io/badge/HTML5-A9D4FF?style=for-the-badge&logo=html5&logoColor=black" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-A9D4FF?style=for-the-badge&logo=css3&logoColor=black" alt="CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-A9D4FF?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-A9D4FF?style=for-the-badge&logo=typescript&logoColor=black" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-A9D4FF?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-A9D4FF?style=for-the-badge&logo=vite&logoColor=black" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-A9D4FF?style=for-the-badge&logo=tailwindcss&logoColor=black" alt="Tailwind CSS" />
+</p>
 
-<!-- FRONT-END — #A9D4FF -->
-<img src="https://api.iconify.design/simple-icons:html5.svg?color=%23A9D4FF" width="38" height="38" alt="HTML5" title="HTML5" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:css.svg?color=%23A9D4FF" width="38" height="38" alt="CSS" title="CSS" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:javascript.svg?color=%23A9D4FF" width="38" height="38" alt="JavaScript" title="JavaScript" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:typescript.svg?color=%23A9D4FF" width="38" height="38" alt="TypeScript" title="TypeScript" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:react.svg?color=%23A9D4FF" width="38" height="38" alt="React" title="React" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:vite.svg?color=%23A9D4FF" width="38" height="38" alt="Vite" title="Vite" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:tailwindcss.svg?color=%23A9D4FF" width="38" height="38" alt="Tailwind CSS" title="Tailwind CSS" />
+<!-- LANGUAGES & BACK-END -->
+<p>
+  <img src="https://img.shields.io/badge/Java-CDBBFF?style=for-the-badge&logo=openjdk&logoColor=black" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-CDBBFF?style=for-the-badge&logo=python&logoColor=black" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-CDBBFF?style=for-the-badge&logo=csharp&logoColor=black" alt="C Sharp" />
+  <img src="https://img.shields.io/badge/Node.js-CDBBFF?style=for-the-badge&logo=nodedotjs&logoColor=black" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MySQL-CDBBFF?style=for-the-badge&logo=mysql&logoColor=black" alt="MySQL" />
+</p>
 
-<br />
-
-<!-- LANGUAGES & BACK-END — #CDBBFF -->
-<img src="https://api.iconify.design/devicon-plain:java.svg?color=%23CDBBFF" width="38" height="38" alt="Java" title="Java" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:python.svg?color=%23CDBBFF" width="38" height="38" alt="Python" title="Python" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:sharp.svg?color=%23CDBBFF" width="38" height="38" alt="C Sharp" title="C Sharp" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:nodedotjs.svg?color=%23CDBBFF" width="38" height="38" alt="Node.js" title="Node.js" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:mysql.svg?color=%23CDBBFF" width="38" height="38" alt="MySQL" title="MySQL" />
-
-<br />
-
-<!-- TOOLS & MORE — #FFE38A -->
-<img src="https://api.iconify.design/simple-icons:git.svg?color=%23FFE38A" width="38" height="38" alt="Git" title="Git" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:github.svg?color=%23FFE38A" width="38" height="38" alt="GitHub" title="GitHub" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/devicon-plain:vscode.svg?color=%23FFE38A" width="38" height="38" alt="VS Code" title="VS Code" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:unity.svg?color=%23FFE38A" width="38" height="38" alt="Unity" title="Unity" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:ibm.svg?color=%23FFE38A" width="38" height="38" alt="IBM Watson" title="IBM Watson" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:telegram.svg?color=%23FFE38A" width="38" height="38" alt="Telegram Bot" title="Telegram Bot" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:openai.svg?color=%23FFE38A" width="38" height="38" alt="OpenAI" title="OpenAI" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:notion.svg?color=%23FFE38A" width="38" height="38" alt="Notion" title="Notion" />
-&nbsp;&nbsp;
-<img src="https://api.iconify.design/simple-icons:trello.svg?color=%23FFE38A" width="38" height="38" alt="Trello" title="Trello" />
-
+<!-- TOOLS & MORE -->
+<p>
+  <img src="https://img.shields.io/badge/Git-FFE38A?style=for-the-badge&logo=git&logoColor=black" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-FFE38A?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-FFE38A?style=for-the-badge&logo=visualstudiocode&logoColor=black" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Unity-FFE38A?style=for-the-badge&logo=unity&logoColor=black" alt="Unity" />
+  <img src="https://img.shields.io/badge/IBM_Watson-FFE38A?style=for-the-badge&logo=ibm&logoColor=black" alt="IBM Watson" />
+  <img src="https://img.shields.io/badge/Telegram-FFE38A?style=for-the-badge&logo=telegram&logoColor=black" alt="Telegram Bot" />
+  <img src="https://img.shields.io/badge/OpenAI-FFE38A?style=for-the-badge&logo=openai&logoColor=black" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Notion-FFE38A?style=for-the-badge&logo=notion&logoColor=black" alt="Notion" />
+  <img src="https://img.shields.io/badge/Trello-FFE38A?style=for-the-badge&logo=trello&logoColor=black" alt="Trello" />
+</p>
 </div>
 <br />
 <br />
