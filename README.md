@@ -1,6 +1,7 @@
 <div align="center">
 
-<img width="2400" height="640" alt="banner" src="https://github.com/user-attachments/assets/b901fda2-f692-4681-b460-4093c5924511" />
+<img width="2560" height="1280" alt="banner-github-ana" src="https://github.com/user-attachments/assets/5871243d-f5a6-4857-a123-5c4a624cdd80" />
+
 
 <br />
 <br />
